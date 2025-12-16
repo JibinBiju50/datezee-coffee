@@ -1,0 +1,96 @@
+---
+// src/components/ProductDetails.astro
+---
+
+<section id="details" class="py-20 bg-brand-dark text-white overflow-hidden relative">
+  
+  <div class="absolute inset-0 opacity-5 pointer-events-none">
+     <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <path d="M0 100 C 20 0 50 0 100 100 Z" fill="white" />
+     </svg>
+  </div>
+
+  <div class="container mx-auto px-4 md:px-6 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      
+      <div>
+        <h2 class="text-3xl md:text-4xl font-serif font-bold mb-6 text-cream">
+          How to Enjoy Datezee
+        </h2>
+        
+        <div class="space-y-8">
+          <div class="flex gap-4">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-light text-white flex items-center justify-center font-bold text-xl shadow-lg">1</div>
+            <div>
+              <h3 class="text-xl font-bold text-cream mb-1">The Perfect Brew</h3>
+              <p class="text-gray-300 leading-relaxed">
+                Add <strong>1-2 teaspoons</strong> of Datezee powder into a glass of hot milk.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-light text-white flex items-center justify-center font-bold text-xl shadow-lg">2</div>
+            <div>
+              <h3 class="text-xl font-bold text-cream mb-1">Mix & Sweeten</h3>
+              <p class="text-gray-300 leading-relaxed">
+                Stir well. Add jaggery, honey, or your preferred sweetener to taste.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-brand-light text-white flex items-center justify-center font-bold text-xl shadow-lg">3</div>
+            <div>
+              <h3 class="text-xl font-bold text-cream mb-1">Creative Uses</h3>
+              <p class="text-gray-300 leading-relaxed">
+                You can also add it to smoothies, bake it into cakes, or use it as a healthy topping!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10">
+        <h3 class="text-2xl font-serif font-bold mb-6 text-cream border-b border-white/10 pb-4">
+          Product Specifications
+        </h3>
+        
+        <dl class="space-y-4">
+          <div class="flex justify-between py-2 border-b border-white/5">
+            <dt class="text-brand-light font-medium">Product Name</dt>
+            <dd class="text-cream font-bold text-right">Dates Seed Powder</dd>
+          </div>
+          
+          <div class="flex justify-between py-2 border-b border-white/5">
+            <dt class="text-brand-light font-medium">Ingredients</dt>
+            <dd class="text-cream font-bold text-right">100% Roasted Date Seeds</dd>
+          </div>
+
+          <div class="flex justify-between py-2 border-b border-white/5">
+            <dt class="text-brand-light font-medium">Origin</dt>
+            <dd class="text-cream font-bold text-right">Kerala, India 🇮🇳</dd>
+          </div>
+
+          <div class="flex justify-between py-2 border-b border-white/5">
+            <dt class="text-brand-light font-medium">Shelf Life</dt>
+            <dd class="text-cream font-bold text-right">12 Months</dd>
+          </div>
+
+          <div class="flex justify-between py-2 border-b border-white/5">
+            <dt class="text-brand-light font-medium">Packaging</dt>
+            <dd class="text-cream font-bold text-right">Eco-friendly Kraft Pouch<br/><span class="text-xs font-normal text-gray-400">(Resealable Zip)</span></dd>
+          </div>
+
+          <div class="pt-4">
+            <dt class="text-brand-light font-medium mb-1">Storage Instructions</dt>
+            <dd class="text-gray-300 text-sm leading-relaxed">
+              Store in a cool, dry place away from direct sunlight. Ensure the zip is closed tightly after every use to maintain freshness.
+            </dd>
+          </div>
+        </dl>
+      </div>
+
+    </div>
+  </div>
+</section>

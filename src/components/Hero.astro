@@ -1,0 +1,82 @@
+---
+// src/components/Hero.astro
+---
+
+<section class="relative pt-24 pb-12 lg:pt-48 lg:pb-32 overflow-hidden">
+  
+  <div class="container mx-auto px-4 md:px-16">
+    
+    <div class="lg:hidden text-center mb-8">
+       <p class="text-sm font-bold tracking-widest text-brand-light uppercase">
+          Enjoy Your Coffee Without Caffeine
+       </p>
+    </div>
+
+    <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-20">
+      
+      <div class="w-full max-w-xs sm:max-w-sm lg:max-w-md flex-1 relative order-1 lg:order-2">
+        <div class="relative z-10">
+           <img 
+            src="/datezee-hero.png" 
+            alt="Datezee Dates Seed Coffee Pouch" 
+            class="w-full h-auto drop-shadow-2xl mx-auto transform hover:scale-105 transition duration-500"
+          />
+        </div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-brand-dark/5 rounded-full -z-10 blur-xl"></div>
+      </div>
+
+      <div class="flex-1 text-center lg:text-left space-y-6 order-2 lg:order-1">
+        
+        <p class="hidden lg:block text-xl text-brand-light font-medium tracking-wide uppercase">
+          Enjoy Your Coffee Without Caffeine
+        </p>
+
+        <h1 class="text-4xl md:text-7xl font-serif font-bold text-brand-dark leading-tight">
+          Datezee <br/>
+          <span class="text-3xl md:text-6xl text-brand-DEFAULT italic">Dates Seed Coffee</span>
+        </h1>
+
+        <p class="text-gray-600 text-base md:text-xl max-w-lg mx-auto lg:mx-0 leading-relaxed">
+          Experience the rich, bold taste of coffee with 0% caffeine. 
+          Rich in antioxidants, high in fiber, and packed with nutrients.
+        </p>
+
+        <div class="flex items-center justify-center lg:justify-start gap-3 pb-2">
+          <img 
+            src="/fssai-logo.png" 
+            alt="FSSAI Licensed" 
+            class="h-8 w-auto opacity-80 hover:opacity-100 transition-opacity" 
+          />
+          <span class="text-xs text-gray-500 font-medium tracking-wide">
+            Lic. No.  21324170000576</span>
+        </div>
+
+        <div class="flex items-baseline justify-center lg:justify-start gap-3 pb-3">
+          <span class="text-2xl font-bold text-brand-dark font-sans">
+            ₹99.00
+          </span>
+  
+          <span class="text-xl text-gray-400 line-through font-sans decoration-gray-400">
+            ₹149.00
+          </span>
+  
+          <span class="ml-2 bg-green-100 text-green-800 text-xs font-bold px-2.5 py-0.5 rounded border border-green-400">
+            33% OFF
+          </span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <a href="#buy" class="px-8 py-4 bg-brand-dark text-white text-lg font-semibold rounded-full shadow-xl hover:bg-brand-DEFAULT hover:-translate-y-1 transition-all duration-300">
+            Buy Now
+          </a>
+  
+          <a href="#features" class="px-8 py-4 bg-white text-brand-dark border-2 border-brand-dark/20 text-lg font-medium rounded-full hover:bg-brand-dark/5 transition-colors">
+            View Benefits
+          </a>
+        </div>
+        
+      </div>
+
+    </div>
+  </div>
+</section>
